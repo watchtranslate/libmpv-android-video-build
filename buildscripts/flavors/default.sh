@@ -39,10 +39,10 @@ cpuflags=
 	--pkg-config-flags=--static \
 	\
 	--disable-muxers \
-	--disable-decoders \
+	--enable-decoders \
 	--disable-encoders \
-	--disable-demuxers \
-	--disable-parsers \
+	--enable-demuxers \
+	--enable-parsers \
 	--disable-protocols \
 	--disable-devices \
 	--disable-filters \

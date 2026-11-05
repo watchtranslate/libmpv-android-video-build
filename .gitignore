@@ -10,3 +10,7 @@ obj
 build
 local.properties
 *~
+watchtranslate/*.log
+watchtranslate/shim/
+watchtranslate/jar/
+buildscripts/scripts/ffmpeg.sh
